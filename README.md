@@ -60,7 +60,6 @@ SQL
 Power BI  
 Tableau  
 
+-------------------------------------------------------------------------------------------------------------------------------------------
+
 ⭐ If you found this project useful, feel free to star the repository!
-
-
-his project useful, feel free to star the repository!
